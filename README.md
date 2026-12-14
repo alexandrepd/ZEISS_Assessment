@@ -29,8 +29,8 @@ Design choices worth knowing up front:
   concrete benefit at this size.
 - Errors use ProblemDetails with a consistent status-code contract (see below) and never
   expose stack traces or connection strings.
-- CI is not part of this submission; the build and test commands a pipeline would run are
-  listed under [Build and tests](#build-and-tests).
+- GitHub Actions builds the solution and runs unit tests. Integration tests require Docker
+  and remain a separate local check; see [Build and tests](#build-and-tests).
 
 ## Run locally with Docker
 
